@@ -2,12 +2,18 @@
 class Jgoose < Formula
   desc "Terminal coding agent in one small native binary, written in Goose"
   homepage "https://github.com/argonloop/jgoose"
-  version "0.3.1"
   license "MIT"
 
   on_macos do
-    url "https://github.com/argonloop/jgoose/releases/download/v0.3.1/jgoose-0.3.1-macos-universal.tar.gz"
-    sha256 "86213883421a0f0cd86ff2b68746e0654946183b1c45ee7960aee8a343c17850"
+    # one universal binary for both CPUs
+    on_arm do
+      url "https://github.com/argonloop/jgoose/releases/download/v0.3.1/jgoose-0.3.1-macos-universal.tar.gz"
+      sha256 "86213883421a0f0cd86ff2b68746e0654946183b1c45ee7960aee8a343c17850"
+    end
+    on_intel do
+      url "https://github.com/argonloop/jgoose/releases/download/v0.3.1/jgoose-0.3.1-macos-universal.tar.gz"
+      sha256 "86213883421a0f0cd86ff2b68746e0654946183b1c45ee7960aee8a343c17850"
+    end
   end
 
   on_linux do
