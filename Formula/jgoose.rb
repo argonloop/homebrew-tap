@@ -7,23 +7,23 @@ class Jgoose < Formula
   on_macos do
     # one universal binary for both CPUs
     on_arm do
-      url "https://github.com/argonloop/jgoose/releases/download/v0.9.0/jgoose-0.9.0-macos-universal.tar.gz"
-      sha256 "9251f8bbc4fce24c2ab99b7e9903aeab754acafac6a1961c6a4714721f312471"
+      url "https://github.com/argonloop/jgoose/releases/download/v0.10.0/jgoose-0.10.0-macos-universal.tar.gz"
+      sha256 "08fe039c11b5d7992b2f5d8452f319a9272184e9aacf818da96b8f666bb1a625"
     end
     on_intel do
-      url "https://github.com/argonloop/jgoose/releases/download/v0.9.0/jgoose-0.9.0-macos-universal.tar.gz"
-      sha256 "9251f8bbc4fce24c2ab99b7e9903aeab754acafac6a1961c6a4714721f312471"
+      url "https://github.com/argonloop/jgoose/releases/download/v0.10.0/jgoose-0.10.0-macos-universal.tar.gz"
+      sha256 "08fe039c11b5d7992b2f5d8452f319a9272184e9aacf818da96b8f666bb1a625"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/argonloop/jgoose/releases/download/v0.9.0/jgoose-0.9.0-linux-x86_64.tar.gz"
-      sha256 "1cea4d828622cfd34f336b967d73a78637d3a8d96d8b115cf53d64ba96b0fe58"
+      url "https://github.com/argonloop/jgoose/releases/download/v0.10.0/jgoose-0.10.0-linux-x86_64.tar.gz"
+      sha256 "2e874e3b9b4a02f79ff244732728c8d3e319195e459c1c3e7072b420098edfa6"
     end
     on_arm do
-      url "https://github.com/argonloop/jgoose/releases/download/v0.9.0/jgoose-0.9.0-linux-arm64.tar.gz"
-      sha256 "1047dfee49081fb3107fd79663b6aa44552eb82721abc81fb7043db0276197e9"
+      url "https://github.com/argonloop/jgoose/releases/download/v0.10.0/jgoose-0.10.0-linux-arm64.tar.gz"
+      sha256 "51db00d75b1d7933bc8e7689a778317a3f7299e618dd5007e00ede9cf6e3cc4b"
     end
   end
 
